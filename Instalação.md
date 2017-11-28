@@ -1,5 +1,5 @@
-1 - Clonar o repositório
-2 - Importar em uma IDE
-3 - Instalar dependências Maven
-4 - Executar
+- Clonar o repositório
+- Importar em uma IDE
+- Instalar dependências Maven
+- Executar
  
